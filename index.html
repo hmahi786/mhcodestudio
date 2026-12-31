@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="logo.jpg">
+  <link rel="apple-touch-icon" href="logo.jpg">
+  <meta name="description" content="MH Code Studio, A Digital Solution Studio for    Website Designing and App Development from Barpeta.">
+  <meta name="author" content="Mahizul Hoque,Satrakanra,Barpeta">
+   <meta name="keywords" content=" MH CODE STUDIO, website design,mobile app build, Mahizul Hoque, Satrakanra, Barpeta">
+  <title>MH Code Studio | Creative Web & App Solutions</title>
+  <style>
+    /* মূল ৰিছেট আৰু ফণ্ট */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-image: url('bg1.jpg');
+	  background-attachment:fixed;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    /* নেভিগেশ্যন বাৰ (Header) */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background-color: #1e293b;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    .logo {
+	
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* ইয়াত span ব্যৱহাৰ কৰি ল'গ'ৰ এটা অংশ সোণালী কৰা হৈছে */
+    .logo span {
+      color: #fbbf24;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #e2e8f0;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #fbbf24;
+    }
+
+    /* হিৰো ছেকচন (Hero Section) */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background-image: url('bg2.jpg');
+	  
+	  
+    }
+
+    .hero h1 {
+      font-size: 46px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #94a3b8;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background-color: #fbbf24;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #f59e0b;
+    }
+
+    /* সেৱাসমূহ (Services Section) */
+    .services {
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background-color: #1e293b;
+      padding: 30px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #38bdf8;
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+
+    /* ফুটাৰ (Footer) */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: #020617;
+      color: #64748b;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+
+    /* মোবাইল স্ক্ৰীণৰ বাবে ৰেচপনচিভ ডিজাইন */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .hero h1 {
+        font-size: 32px;
+      }
+   
+	
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="logo"> MH <span>CODE STUDIO</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="ourproject.html">Projects</a></li>
+        <li><a href="contactus.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Welcome to <span>MH Code Studio</span></h1>
+    <p>We craft modern websites, custom web applications, and digital experiences tailored to bring your ideas to life.</p>
+    <a href="#services" class="btn">Explore Our Work</a>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2>Our <span>Services</span></h2>
+    <div class="service-grid">
+      <div class="card">
+        <h3>Web Design</h3>
+        <p>Clean, modern, and responsive user interfaces designed to look great on any device.</p>
+      </div>
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Fast, secure, and scalable websites built with clean HTML, CSS, JavaScript, and modern frameworks.</p>
+      </div>
+      <div class="card">
+        <h3>App Development</h3>
+        <p>Custom mobile and web applications engineered for smooth performance and great user experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>&copy; 2026 MH Code Studio. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
